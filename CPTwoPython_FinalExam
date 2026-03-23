@@ -1,0 +1,49 @@
+#Problem1
+
+'''students = [
+    {"name": "Kurt", "score": 15}, 
+    {"name": "Carl", "score": 23},
+    {"name": "JK", "score": 22},
+    {"name": "James", "score": 30},
+    {"name": "Kelvin", "score": 9},
+    {"name": "Haze", "score": 18},
+    {"name": "Gaze", "score": 10},
+    {"name": "Soap", "score": 20},
+    {"name": "Price", "score": 28},
+    {"name": "McQueen", "score": 26},
+    {"name": "Bascreveil", "score": 25},
+    {"name": "Luna", "score": 16},
+    {"name": "Ian", "score": 21},
+    {"name": "Joel", "score": 18}
+]
+lalimit = int(input("Enter a score: "))
+
+print(f"\nStudent with the same and lower score than {lalimit}")
+
+lafiltered_scores = []
+for student in students:
+    if student["score"] <= lalimit:
+        print(f"Name: {student['name']} Score: {student['score']}")
+        lafiltered_scores.append(student["score"])
+
+if lafiltered_scores:
+    average = sum(lafiltered_scores) / len(lafiltered_scores)
+    print(f"their average score: {average:.2f}")
+else:
+    print("No students found with that score or lower.")'''
+    
+#Problem2
+
+'''leshuffle = [5, 7, 10, 1, 2, 4, 9, 8, 3, 6]
+
+print(f"Shuffle list: {leshuffle}")
+
+sorted_list = list(leshuffle)
+
+n = len(sorted_list)
+for i in range(n):
+    for j in range(0, n - i - 1):
+        if sorted_list[j] > sorted_list[j + 1]:
+            sorted_list[j], sorted_list[j + 1] = sorted_list[j + 1], sorted_list[j]
+
+print(f"Sorted list: {sorted_list}")'''
